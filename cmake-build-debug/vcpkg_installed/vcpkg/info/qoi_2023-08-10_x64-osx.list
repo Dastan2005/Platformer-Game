@@ -1,0 +1,8 @@
+x64-osx/
+x64-osx/include/
+x64-osx/include/qoi.h
+x64-osx/share/
+x64-osx/share/qoi/
+x64-osx/share/qoi/copyright
+x64-osx/share/qoi/vcpkg.spdx.json
+x64-osx/share/qoi/vcpkg_abi_info.txt

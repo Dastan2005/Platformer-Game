@@ -1,0 +1,13 @@
+x64-osx/
+x64-osx/include/
+x64-osx/include/mmx/
+x64-osx/include/mmx/json.h
+x64-osx/include/mmx/sched.h
+x64-osx/include/mmx/sdefl.h
+x64-osx/include/mmx/sinfl.h
+x64-osx/include/mmx/web.h
+x64-osx/share/
+x64-osx/share/mmx/
+x64-osx/share/mmx/copyright
+x64-osx/share/mmx/vcpkg.spdx.json
+x64-osx/share/mmx/vcpkg_abi_info.txt

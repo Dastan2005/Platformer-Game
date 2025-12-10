@@ -1,0 +1,9 @@
+x64-osx/
+x64-osx/include/
+x64-osx/include/cgltf.h
+x64-osx/include/cgltf_write.h
+x64-osx/share/
+x64-osx/share/cgltf/
+x64-osx/share/cgltf/copyright
+x64-osx/share/cgltf/vcpkg.spdx.json
+x64-osx/share/cgltf/vcpkg_abi_info.txt

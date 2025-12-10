@@ -1,0 +1,10 @@
+x64-osx/
+x64-osx/include/
+x64-osx/include/dr_flac.h
+x64-osx/include/dr_mp3.h
+x64-osx/include/dr_wav.h
+x64-osx/share/
+x64-osx/share/drlibs/
+x64-osx/share/drlibs/copyright
+x64-osx/share/drlibs/vcpkg.spdx.json
+x64-osx/share/drlibs/vcpkg_abi_info.txt

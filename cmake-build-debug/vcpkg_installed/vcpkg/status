@@ -1,0 +1,108 @@
+Package: cgltf
+Version: 1.14
+Architecture: x64-osx
+Multi-Arch: same
+Abi: 0ffb5f03f95144cf42eef1d438f4a294ca9f57970c260661882a344ad6de72fe
+Description: Single-file glTF 2.0 loader and writer written in C99
+Status: install ok installed
+
+Package: dirent
+Version: 1.24
+Architecture: x64-osx
+Multi-Arch: same
+Abi: f2aa8832535ba245cf11fc5fae8cfd464467a3d2360e08e677e050e963f775c1
+Description: Dirent is a C/C++ programming interface that allows programmers to retrieve information about files and directories under Linux/UNIX. This project provides Linux compatible Dirent interface for Microsoft Windows.
+Status: install ok installed
+
+Package: drlibs
+Version: 2023-08-16
+Architecture: x64-osx
+Multi-Arch: same
+Abi: 25b14a41fa37bc6153f7bf5b337a8a18b2e1852b820494e3a3bc49569cb0a930
+Description: Single-file audio decoding libraries for C/C++
+Status: install ok installed
+
+Package: vcpkg-cmake-config
+Version: 2024-05-23
+Architecture: x64-osx
+Multi-Arch: same
+Abi: a5637f7dfadb857eede8404ed8826b9ab37f7ba6bb6534e2b023ce8e26da4a8f
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2024-04-23
+Architecture: x64-osx
+Multi-Arch: same
+Abi: 727a6da9a6e2b9a9412252511c33a4dd181fdc1ec51e6811bfea2c31faf6d55c
+Status: install ok installed
+
+Package: glfw3
+Version: 3.4
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-osx
+Multi-Arch: same
+Abi: 8c4fb71bf08542ab813926ad8a91f8537f6d08b18bcc43b68740df13ec0f5382
+Description: GLFW is a free, Open Source, multi-platform library for OpenGL, OpenGL ES and Vulkan application development. It provides a simple, platform-independent API for creating windows, contexts and surfaces, reading input, handling events, etc.
+Status: install ok installed
+
+Package: miniaudio
+Version: 0.11.21
+Architecture: x64-osx
+Multi-Arch: same
+Abi: f1e31446af800142117334c8b99dc38aff7635764cc938621d01c8e067b77960
+Description: Audio playback and capture library written in C, in a single source file
+Status: install ok installed
+
+Package: mmx
+Version: 2022-03-27
+Architecture: x64-osx
+Multi-Arch: same
+Abi: a41a3a645bd3f2b99cd2e33d3a449ab5334630281c87ca3fdabc505dded120cf
+Description: Single header libraries for C/C++
+Status: install ok installed
+
+Package: nanosvg
+Version: 2023-12-29
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-osx
+Multi-Arch: same
+Abi: edb8c110b5b087dc2ff4275e5b6d8fae16ec383d0dc5a5e8559a3370ff953895
+Description: NanoSVG is a simple stupid single-header-file SVG parser. It is accompanied by a simple SVG rasterizer.
+Status: install ok installed
+
+Package: qoi
+Version: 2023-08-10
+Architecture: x64-osx
+Multi-Arch: same
+Abi: 899dc74a76fb99f488eeba93881e344c299cf246af7df62d54c6587dc163e658
+Description: The Quite OK Image Format for fast, lossless image compression
+Status: install ok installed
+
+Package: stb
+Version: 2024-07-29
+Port-Version: 1
+Architecture: x64-osx
+Multi-Arch: same
+Abi: 19e5b7146541f5b382193a87078dafc68b2254fcddd09ccf5684f0a59ffaa5c0
+Description: public domain header-only libraries
+Status: install ok installed
+
+Package: raylib
+Version: 5.0
+Port-Version: 2
+Depends: cgltf, dirent, drlibs, glfw3, miniaudio, mmx, nanosvg, qoi, stb, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-osx
+Multi-Arch: same
+Abi: b5bf74fd1bf9d482fbf322fd08455f844f347fb38c6270f8a211b5589b8b5693
+Description: A simple and easy-to-use library to enjoy videogames programming
+Default-Features: use-audio
+Status: install ok installed
+
+Package: raylib
+Feature: use-audio
+Architecture: x64-osx
+Multi-Arch: same
+Description: Build raylib with audio module
+Status: install ok installed
+

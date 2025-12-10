@@ -1,0 +1,73 @@
+Detecting compiler hash for triplet x64-osx...
+Compiler found: /usr/bin/c++
+The following packages are already installed:
+    cgltf:x64-osx@1.14
+    dirent:x64-osx@1.24
+    drlibs:x64-osx@2023-08-16
+    glfw3:x64-osx@3.4#1
+    miniaudio:x64-osx@0.11.21
+    mmx:x64-osx@2022-03-27
+    nanosvg:x64-osx@2023-12-29
+    qoi:x64-osx@2023-08-10
+    raylib[core,use-audio]:x64-osx@5.0#2
+    stb:x64-osx@2024-07-29#1
+    vcpkg-cmake:x64-osx@2024-04-23
+    vcpkg-cmake-config:x64-osx@2024-05-23
+cgltf is header-only and can be used from CMake via:
+
+  find_path(CGLTF_INCLUDE_DIRS "cgltf.h")
+  target_include_directories(main PRIVATE ${CGLTF_INCLUDE_DIRS})
+
+drlibs is header-only and can be used from CMake via:
+
+  find_path(DRLIBS_INCLUDE_DIRS "dr_flac.h")
+  target_include_directories(main PRIVATE ${DRLIBS_INCLUDE_DIRS})
+
+glfw3 provides CMake targets:
+
+  # this is heuristically generated, and may not be correct
+  find_package(glfw3 CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE glfw)
+
+glfw3 provides pkg-config modules:
+
+  # A multi-platform library for OpenGL, window and input
+  glfw3
+
+miniaudio is header-only and can be used from CMake via:
+
+  find_path(MINIAUDIO_INCLUDE_DIRS "miniaudio.h")
+  target_include_directories(main PRIVATE ${MINIAUDIO_INCLUDE_DIRS})
+
+mmx is header-only and can be used from CMake via:
+
+  find_path(MMX_INCLUDE_DIRS "mmx/json.h")
+  target_include_directories(main PRIVATE ${MMX_INCLUDE_DIRS})
+
+nanosvg provides CMake targets:
+
+  # this is heuristically generated, and may not be correct
+  find_package(NanoSVG CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE NanoSVG::nanosvg NanoSVG::nanosvgrast)
+
+qoi is header-only and can be used from CMake via:
+
+  find_path(QOI_INCLUDE_DIRS "qoi.h")
+  target_include_directories(main PRIVATE ${QOI_INCLUDE_DIRS})
+
+The package stb provides CMake targets:
+
+    find_package(Stb REQUIRED)
+    target_include_directories(main PRIVATE ${Stb_INCLUDE_DIR})
+raylib provides CMake targets:
+
+  # this is heuristically generated, and may not be correct
+  find_package(raylib CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE raylib)
+
+raylib provides pkg-config modules:
+
+  # A simple and easy-to-use library to enjoy videogames programming
+  raylib
+
+All requested installations completed successfully in: 188 us
